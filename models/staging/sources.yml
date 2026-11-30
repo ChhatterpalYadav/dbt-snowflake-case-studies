@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: raw
+    database: DBT_DB
+    schema: DEV
+    tables:
+      - name: raw_customers
+      - name: raw_orders_header
