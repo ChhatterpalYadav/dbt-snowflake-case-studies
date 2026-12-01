@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: fct_orders_streamed
+    columns:
+      - name: order_id
+        data_tests:
+          - unique
+          - not_null
+      - name: customer_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('stg_customers')
+                field: customer_id

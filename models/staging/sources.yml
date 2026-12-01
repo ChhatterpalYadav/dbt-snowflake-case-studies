@@ -7,3 +7,15 @@ sources:
     tables:
       - name: raw_customers
       - name: raw_orders_header
+
+  - name: streaming
+    database: DBT_DB
+    schema: DEV
+    config:
+      loaded_at_field: "convert_timezone('America/Los_Angeles', 'UTC', loaded_at)"
+      freshness:
+        warn_after: {count: 1, period: hour}
+        error_after: {count: 2, period: hour}
+    tables:
+      - name: orders_staging
+        
