@@ -25,3 +25,11 @@ models:
           - accepted_values:
               arguments:
                 values: ['created', 'paid', 'shipped', 'cancelled']
+
+  - name: stg_marketing_events
+    columns:
+      - name: event_type
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['impression', 'click', 'purchase', 'form_submit']

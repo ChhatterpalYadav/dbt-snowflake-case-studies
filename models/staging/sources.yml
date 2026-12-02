@@ -18,4 +18,5 @@ sources:
         error_after: {count: 2, period: hour}
     tables:
       - name: orders_staging
+      - name: marketing_events_curated
         
